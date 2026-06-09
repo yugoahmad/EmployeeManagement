@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmployeeManagement.API/EmployeeManagement.API.csproj" />
+  <Project Path="EmployeeManagement.WebApp/EmployeeManagement.WebApp.csproj" />
+  <Project Path="ProjectTigaraksa.DataAccess/EmployeeManagement.DataAccess.csproj" />
+</Solution>
